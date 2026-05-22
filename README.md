@@ -1,0 +1,1 @@
+SH FOR CLI ( Gemini AI CLI API )
