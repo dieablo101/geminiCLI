@@ -2,10 +2,8 @@
 
 # --- CONFIG ---
 API_KEY="$GEMINI_API_KEY"
-# Try 'gemini-pro' if 'gemini-1.5-flash' continues to fail
-MODEL="gemini-3.1-flash-lite-preview"
-API_URL="https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${API_KEY}"
-
+MODEL="gemini-pro-latest"
+API_URL="https://generativelanguage.googleapis.com/v1alpha/models/${MODEL}:generateContent?key=${API_KEY}"
 
 # --- DNS FIX ---
 if ! nslookup google.com > /dev/null 2>&1; then
